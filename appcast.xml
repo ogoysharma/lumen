@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0</title>
-      <pubDate>Tue, 22 Dec 2026 18:49:30 +0000</pubDate>
-      <sparkle:version>20261223004919</sparkle:version>
-      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <title>Lumen 1.0.1</title>
+      <pubDate>Tue, 22 Dec 2026 19:16:10 +0000</pubDate>
+      <sparkle:version>20261223011540</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[First public release of Lumen.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0/Lumen.zip" sparkle:edSignature="uZWDL57ibWR0bj2TfhgYtH5hs3H7TddjEyiop9m5uKOS/MYRwNrPrJ6f4Nk1hhzOuiFvcSpndwdl0u5iSUUXDQ==" length="3288639" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[New: icons-only sidebar — drag the sidebar edge all the way left. Redesigned hover sidebar. Fixes: tab names saved correctly, sleeping tabs keep their history, safer Delete Space, Tabs menu shows real tab names, and several layout fixes.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.1/Lumen.zip" sparkle:edSignature="CM95S8o8I0lkGQ6qsKlhHcODxkheVJHiuXQHSbCUNoa6YMS98iWRKfhSTfV0m/grIprF+zIFO6+DhtTIzC6PDw==" length="3405578" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
