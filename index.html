@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen — a calm, private browser for Mac</title>
+<meta name="description" content="Lumen is a fast, private web browser for macOS with built-in ad and tracker blocking.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --accent: #2a6bf2; --text: #eef0f6; --muted: #a3a9bd; --card: rgba(255,255,255,.06); --line: rgba(255,255,255,.1); }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 16px/1.55 "Inter Tight", "Google Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+         color: var(--text); min-height: 100vh;
+         background: radial-gradient(1200px 700px at 15% -10%, #3b3f8f 0%, transparent 60%),
+                     radial-gradient(900px 600px at 100% 10%, #2a5aa8 0%, transparent 55%), #10121c; }
+  main { max-width: 920px; margin: 0 auto; padding: 72px 24px 48px; }
+  header { text-align: center; }
+  header img { width: 128px; height: 128px; filter: drop-shadow(0 18px 40px rgba(20,60,200,.45)); }
+  h1 { font-size: clamp(40px, 7vw, 64px); letter-spacing: -.03em; line-height: 1.05; margin-top: 20px; }
+  .lede { color: var(--muted); font-size: 19px; max-width: 560px; margin: 16px auto 0; }
+  .cta { margin-top: 34px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 28px; border-radius: 999px;
+         background: var(--accent); color: #fff; font-weight: 600; font-size: 17px; text-decoration: none;
+         box-shadow: 0 10px 30px rgba(42,107,242,.45), inset 0 1px 0 rgba(255,255,255,.3);
+         transition: transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 14px 36px rgba(42,107,242,.55), inset 0 1px 0 rgba(255,255,255,.3); }
+  .btn svg { width: 18px; height: 18px; }
+  .meta { color: var(--muted); font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 64px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px;
+          backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+  .card h3 { font-size: 16px; margin-bottom: 4px; }
+  .card p { color: var(--muted); font-size: 14.5px; }
+  section.install { margin-top: 56px; }
+  h2 { font-size: 24px; letter-spacing: -.01em; margin-bottom: 14px; }
+  ol { padding-left: 22px; color: var(--muted); }
+  ol li { margin: 8px 0; } ol b { color: var(--text); font-weight: 600; }
+  .note { margin-top: 14px; font-size: 14px; color: var(--muted); }
+  footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Lumen icon">
+    <h1>Lumen</h1>
+    <p class="lede">A calm, fast browser for Mac, with ads and trackers blocked from the first page you open.</p>
+    <div class="cta">
+      <a class="btn" id="download" href="https://github.com/ogoysharma/lumen/releases/latest/download/Lumen.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        Download for Mac
+      </a>
+      <span class="meta"><span id="version">Latest version</span> · macOS 26 or later · Apple chip &amp; Intel · Free</span>
+    </div>
+  </header>
+
+  <div class="grid">
+    <div class="card"><h3>Blocks ads and trackers</h3><p>EasyList and EasyPrivacy are built in, with a live count of what was stopped.</p></div>
+    <div class="card"><h3>Spaces and split view</h3><p>Keep work and personal tabs apart, and put two pages side by side.</p></div>
+    <div class="card"><h3>One bar for everything</h3><p>Search, open a site, switch tabs or run a command from one place.</p></div>
+    <div class="card"><h3>Light on your Mac</h3><p>Built on the engine already inside macOS, so it uses little memory and battery.</p></div>
+    <div class="card"><h3>Reader mode</h3><p>Turns cluttered articles into clean, comfortable text.</p></div>
+    <div class="card"><h3>Updates itself</h3><p>New versions arrive automatically. Your tabs and history stay on your Mac.</p></div>
+  </div>
+
+  <section class="install">
+    <h2>Installing</h2>
+    <ol>
+      <li>Open the downloaded <b>Lumen.zip</b> and drag <b>Lumen</b> into your <b>Applications</b> folder.</li>
+      <li>Open Lumen. macOS will say it can't verify the app; click <b>Done</b>.</li>
+      <li>Open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Lumen.</li>
+    </ol>
+    <p class="note">You only do this once. Lumen is an independent project that isn't registered with Apple's paid developer program, which is why macOS asks. Updates install without this step.</p>
+  </section>
+
+  <footer>Lumen keeps your browsing on your Mac. This page has no trackers.</footer>
+</main>
+<script>
+  // Show the current version from the update list, so this page never needs editing.
+  fetch('appcast.xml', { cache: 'no-store' }).then(r => r.text()).then(t => {
+    const v = new DOMParser().parseFromString(t, 'application/xml').getElementsByTagName('sparkle:shortVersionString')[0];
+    if (v) document.getElementById('version').textContent = 'Version ' + v.textContent;
+  }).catch(() => {});
+</script>
+</body>
+</html>
