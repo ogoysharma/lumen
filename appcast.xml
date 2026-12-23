@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.10</title>
-      <pubDate>Wed, 23 Dec 2026 15:33:12 +0000</pubDate>
-      <sparkle:version>20261223213306</sparkle:version>
-      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
+      <title>Lumen 1.0.11</title>
+      <pubDate>Wed, 23 Dec 2026 19:39:48 +0000</pubDate>
+      <sparkle:version>20261224013941</sparkle:version>
+      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[When a site asks for a passkey, Lumen now explains why passkeys aren't available and offers to open the page in Safari.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.10/Lumen.zip" sparkle:edSignature="bnyaGgoB7lOtkjN1OkKD+G4lCvC1JpsN5Rn0m46SKmlbbffFzy5hcRdJ1jRHES6h/NKSo/xAM18fU7cdCbbuCQ==" length="3521440" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Move any tab into its own window: drag it out of Lumen, right-click it and choose Move to New Window, or press Option-Command-N. Click Back to Sidebar to return it.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.11/Lumen.zip" sparkle:edSignature="CnbvnduckQfZQ1Lro7kRqmsI5GkIIgheDd32tHJfkF0MYSkLphdFNVx+TocEogDKhEoqJzcfgx+5eEW7vkZeDg==" length="3552708" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
