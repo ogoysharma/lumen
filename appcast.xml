@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.9</title>
-      <pubDate>Wed, 23 Dec 2026 15:27:23 +0000</pubDate>
-      <sparkle:version>20261223212710</sparkle:version>
-      <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
+      <title>Lumen 1.0.10</title>
+      <pubDate>Wed, 23 Dec 2026 15:33:12 +0000</pubDate>
+      <sparkle:version>20261223213306</sparkle:version>
+      <sparkle:shortVersionString>1.0.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Fixes YouTube ads showing without a Skip button. The ad blocker now follows each site's exceptions.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.9/Lumen.zip" sparkle:edSignature="8+wqLmj9wx4TfI1fFgF4kTqbe7CRrGeJlQCwW1v6YikgKxPhymvSoRc7iX04kVNcfLEAHSL2eU6in36r2ZxkBQ==" length="3516902" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[When a site asks for a passkey, Lumen now explains why passkeys aren't available and offers to open the page in Safari.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.10/Lumen.zip" sparkle:edSignature="bnyaGgoB7lOtkjN1OkKD+G4lCvC1JpsN5Rn0m46SKmlbbffFzy5hcRdJ1jRHES6h/NKSo/xAM18fU7cdCbbuCQ==" length="3521440" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
