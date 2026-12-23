@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.7</title>
-      <pubDate>Wed, 23 Dec 2026 11:29:10 +0000</pubDate>
-      <sparkle:version>20261223172434</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>Lumen 1.0.8</title>
+      <pubDate>Wed, 23 Dec 2026 15:22:41 +0000</pubDate>
+      <sparkle:version>20261223212232</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Fixes the selected tab's icon being hidden in the icons-only sidebar.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.7/Lumen.zip" sparkle:edSignature="VxOo0TFVGM1K9beeS8SZJIcah1wFXneEaD8YEjdCkCobXfM8JOxZI45/i63pgUx5T70scAt+ZMQHvMSTsrQxDw==" length="3478416" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Downloads are now checked by macOS before opening, like in Safari. New: Print (⌘P), sign-in for sites that ask for a username and password, and Inspect Element. History now includes pages on sites like YouTube and Instagram. Nothing is lost if you quit right after a change.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.8/Lumen.zip" sparkle:edSignature="BZGPcy2sl7QStQrJASzzRPay7jkVRHJR0yZjibU+hopcLQS0Lwp7d+KXrUTt+nrNEV9k8uAIGnbBTK+KHkLFCw==" length="3500958" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
