@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.12</title>
-      <pubDate>Thu, 24 Dec 2026 02:48:26 +0000</pubDate>
-      <sparkle:version>20261224084616</sparkle:version>
-      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+      <title>Lumen 1.0.13</title>
+      <pubDate>Thu, 24 Dec 2026 12:25:03 +0000</pubDate>
+      <sparkle:version>20261224182329</sparkle:version>
+      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Tab dragging rebuilt: drag a tab onto another to swap places, onto the page for Split View, or out of the window to open it on its own. Tabs no longer land on web pages as files.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.12/Lumen.zip" sparkle:edSignature="pi7wKiRLKTuuYHXqc4OjsyRGnrUe6bNeyjYFW9Fwj91UPyiIm+6VQyL5T3KrGvgWF8Q/D8LOGNituHKMJ2ZKCQ==" length="3595585" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[New: a Downloads button with live progress and Show in Finder (⌥⌘L). Ask Lumen (⌘E): ask about your tabs with Apple's free on-device AI, plus one-click Skills. Shift-click a link to preview it, and Always Mute a site from the tab menu.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.13/Lumen.zip" sparkle:edSignature="TVzdiUuSLiApVtRHKVuurW46OiXTKLW/O63SCCI86kEn5Q9v/kXXuSMv9uECoYP9Uv84H+XI2USovliGTSmuBg==" length="3939497" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
