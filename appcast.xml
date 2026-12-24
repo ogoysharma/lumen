@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.11</title>
-      <pubDate>Wed, 23 Dec 2026 19:39:48 +0000</pubDate>
-      <sparkle:version>20261224013941</sparkle:version>
-      <sparkle:shortVersionString>1.0.11</sparkle:shortVersionString>
+      <title>Lumen 1.0.12</title>
+      <pubDate>Thu, 24 Dec 2026 02:48:26 +0000</pubDate>
+      <sparkle:version>20261224084616</sparkle:version>
+      <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Move any tab into its own window: drag it out of Lumen, right-click it and choose Move to New Window, or press Option-Command-N. Click Back to Sidebar to return it.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.11/Lumen.zip" sparkle:edSignature="CnbvnduckQfZQ1Lro7kRqmsI5GkIIgheDd32tHJfkF0MYSkLphdFNVx+TocEogDKhEoqJzcfgx+5eEW7vkZeDg==" length="3552708" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Tab dragging rebuilt: drag a tab onto another to swap places, onto the page for Split View, or out of the window to open it on its own. Tabs no longer land on web pages as files.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.12/Lumen.zip" sparkle:edSignature="pi7wKiRLKTuuYHXqc4OjsyRGnrUe6bNeyjYFW9Fwj91UPyiIm+6VQyL5T3KrGvgWF8Q/D8LOGNituHKMJ2ZKCQ==" length="3595585" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
