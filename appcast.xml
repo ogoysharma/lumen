@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.14</title>
-      <pubDate>Thu, 24 Dec 2026 12:39:25 +0000</pubDate>
-      <sparkle:version>20261224183915</sparkle:version>
-      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
+      <title>Lumen 1.0.15</title>
+      <pubDate>Thu, 24 Dec 2026 13:36:30 +0000</pubDate>
+      <sparkle:version>20261224193624</sparkle:version>
+      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Tab groups: put tabs in colored groups, and groups inside groups. Click a group to fold it, drag a tab onto a group to add it, right-click for rename, color, ungroup or close. Works in the sidebar, the icons-only sidebar and the horizontal tab bar. Notes beside the page (Shift-Command-E): write while you browse, add the page's link or selected text, and Ask Lumen reads your note and can add its answers to it.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.14/Lumen.zip" sparkle:edSignature="HcFC3UU83/eYPVRUe5Y2VdRPxh38UZxMKMwzGe77juKIk5SecBq0BOYWTiFznrrDRCWHDCmwbTQriDPnfRebCg==" length="4279413" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Bookmarks with folders and import from Safari, Chrome, Edge, Brave and Arc. A History window you can search and delete from. Clear Browsing Data and per-site settings. Pages that fail to load keep their address and retry when you're back online. Page alerts no longer lock up Lumen. Zoom is remembered per site. Separate logins per Space. Export as PDF and Share. Faster launch with many tabs.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.15/Lumen.zip" sparkle:edSignature="BniJg7sYwLrKieu8leWca3j3MqZMzExyvF4lnXwcqwS+FCtpxvzydyeeXjvsfXLxKt+FHFML8xjUX3LpNMZrBA==" length="4838131" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
