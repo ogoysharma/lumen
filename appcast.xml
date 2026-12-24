@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.13</title>
-      <pubDate>Thu, 24 Dec 2026 12:25:03 +0000</pubDate>
-      <sparkle:version>20261224182329</sparkle:version>
-      <sparkle:shortVersionString>1.0.13</sparkle:shortVersionString>
+      <title>Lumen 1.0.14</title>
+      <pubDate>Thu, 24 Dec 2026 12:39:25 +0000</pubDate>
+      <sparkle:version>20261224183915</sparkle:version>
+      <sparkle:shortVersionString>1.0.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[New: a Downloads button with live progress and Show in Finder (⌥⌘L). Ask Lumen (⌘E): ask about your tabs with Apple's free on-device AI, plus one-click Skills. Shift-click a link to preview it, and Always Mute a site from the tab menu.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.13/Lumen.zip" sparkle:edSignature="TVzdiUuSLiApVtRHKVuurW46OiXTKLW/O63SCCI86kEn5Q9v/kXXuSMv9uECoYP9Uv84H+XI2USovliGTSmuBg==" length="3939497" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Tab groups: put tabs in colored groups, and groups inside groups. Click a group to fold it, drag a tab onto a group to add it, right-click for rename, color, ungroup or close. Works in the sidebar, the icons-only sidebar and the horizontal tab bar. Notes beside the page (Shift-Command-E): write while you browse, add the page's link or selected text, and Ask Lumen reads your note and can add its answers to it.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.14/Lumen.zip" sparkle:edSignature="HcFC3UU83/eYPVRUe5Y2VdRPxh38UZxMKMwzGe77juKIk5SecBq0BOYWTiFznrrDRCWHDCmwbTQriDPnfRebCg==" length="4279413" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
