@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.18</title>
-      <pubDate>Sun, 27 Dec 2026 08:54:21 +0000</pubDate>
-      <sparkle:version>20261227145415</sparkle:version>
-      <sparkle:shortVersionString>1.0.18</sparkle:shortVersionString>
+      <title>Lumen 1.0.19</title>
+      <pubDate>Sun, 27 Dec 2026 09:33:40 +0000</pubDate>
+      <sparkle:version>20261227153329</sparkle:version>
+      <sparkle:shortVersionString>1.0.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Search suggestions as you type, from your search engine (never in private tabs, and you can turn them off in Settings). Tabs you come back to are ready sooner: a sleeping tab starts loading when you rest the pointer on it, and tabs now sleep after 2 hours instead of 30 minutes. Searching for things like c++ now keeps the plus signs.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.18/Lumen.zip" sparkle:edSignature="lpEeoVEUfQCy/QRmXiFr5UsRZXkdcZ2F3qObo6iYwKK/UxLUMUoAiXDWjcrfUSBqi3uG0Cb66lvC7Rws0l3YDg==" length="5085247" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Fixes the Shields count badge being covered when you hover the button next to it.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.19/Lumen.zip" sparkle:edSignature="rZb7QWsjb/CW4FmEXgpKimKu1T+JlIEom9Ts63TUey5cbRgPRiCT0Q0846BE9C1i2i9P9VRPOC4Bh+FAOqEHCg==" length="5114084" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
