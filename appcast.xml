@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.16</title>
-      <pubDate>Sun, 27 Dec 2026 06:43:27 +0000</pubDate>
-      <sparkle:version>20261227124319</sparkle:version>
-      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+      <title>Lumen 1.0.17</title>
+      <pubDate>Sun, 27 Dec 2026 08:15:55 +0000</pubDate>
+      <sparkle:version>20261227141513</sparkle:version>
+      <sparkle:shortVersionString>1.0.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[A new Settings window with sections, and an Archived Tabs window. Pinned tabs stay pinned when you close them. Links open next to their page. Focus mode works with tabs on top. Site icons load instantly at launch. Fixes for history, Space dots, tab letters and archiving.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.16/Lumen.zip" sparkle:edSignature="HcKaQcLicmrib0gKMeaaD7KAESgh/fRjVVoQtA727DcoyOm2SElyEFhKq6vV3KP7NEoANm6rmSfrMEa7/6MiDA==" length="5027624" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Lumen now fits any window and sidebar size. Buttons no longer run into the window controls in a narrow sidebar, the Ask and Notes panels float over the page in small windows instead of squeezing it, and the search bar always stays inside the window.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.17/Lumen.zip" sparkle:edSignature="DecU5Jz/6VOgLFhSeBVkoLiNgRcolwMRK6UC+TWBBC4F/4yRixbF75x2MI5rDSCuwCdys0r6GAgLMrH9yHFdBQ==" length="5050465" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
