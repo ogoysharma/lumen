@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.15</title>
-      <pubDate>Thu, 24 Dec 2026 13:36:30 +0000</pubDate>
-      <sparkle:version>20261224193624</sparkle:version>
-      <sparkle:shortVersionString>1.0.15</sparkle:shortVersionString>
+      <title>Lumen 1.0.16</title>
+      <pubDate>Sun, 27 Dec 2026 06:43:27 +0000</pubDate>
+      <sparkle:version>20261227124319</sparkle:version>
+      <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Bookmarks with folders and import from Safari, Chrome, Edge, Brave and Arc. A History window you can search and delete from. Clear Browsing Data and per-site settings. Pages that fail to load keep their address and retry when you're back online. Page alerts no longer lock up Lumen. Zoom is remembered per site. Separate logins per Space. Export as PDF and Share. Faster launch with many tabs.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.15/Lumen.zip" sparkle:edSignature="BniJg7sYwLrKieu8leWca3j3MqZMzExyvF4lnXwcqwS+FCtpxvzydyeeXjvsfXLxKt+FHFML8xjUX3LpNMZrBA==" length="4838131" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[A new Settings window with sections, and an Archived Tabs window. Pinned tabs stay pinned when you close them. Links open next to their page. Focus mode works with tabs on top. Site icons load instantly at launch. Fixes for history, Space dots, tab letters and archiving.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.16/Lumen.zip" sparkle:edSignature="HcKaQcLicmrib0gKMeaaD7KAESgh/fRjVVoQtA727DcoyOm2SElyEFhKq6vV3KP7NEoANm6rmSfrMEa7/6MiDA==" length="5027624" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
