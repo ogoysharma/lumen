@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.26</title>
-      <pubDate>Thu, 31 Dec 2026 09:26:22 +0000</pubDate>
-      <sparkle:version>20261231152613</sparkle:version>
-      <sparkle:shortVersionString>1.0.26</sparkle:shortVersionString>
+      <title>Lumen 1.0.27</title>
+      <pubDate>Thu, 31 Dec 2026 09:34:38 +0000</pubDate>
+      <sparkle:version>20261231153428</sparkle:version>
+      <sparkle:shortVersionString>1.0.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Make Lumen yours: a new theme editor gives each Space its own colours (up to three), colour strength, film grain and light or dark. Open it from Settings, the command bar, or right-click a Space. The window glass is clearer too, and text stays easy to read at any colour or grain setting.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.26/Lumen.zip" sparkle:edSignature="r2gpOU/OuwhDQz/AcJ+UWjlQGoL2aJVZzXbYzL5OAbVoQlOeehM/h+wJvAr8FLo8V3Xo0uDLFP4mXUjzNyd+Cg==" length="9048939" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Grain now has its own slider in the theme editor, from fine to heavy, so you can set exactly how much texture you want. Text stays easy to read at every setting.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.27/Lumen.zip" sparkle:edSignature="Qqug0/Uh6KZxNtnUwN/AhbhBgU64W7/u5+r4P9OQlMdPs80B0QNfHpC751jTEk5811HfisFXaEEPyfGEY1RuDw==" length="9060928" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
