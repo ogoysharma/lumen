@@ -3,13 +3,13 @@
   <channel>
     <title>Lumen</title>
     <item>
-      <title>Lumen 1.0.28</title>
-      <pubDate>Thu, 31 Dec 2026 09:45:58 +0000</pubDate>
-      <sparkle:version>20261231154546</sparkle:version>
-      <sparkle:shortVersionString>1.0.28</sparkle:shortVersionString>
+      <title>Lumen 1.0.29</title>
+      <pubDate>Thu, 31 Dec 2026 13:34:21 +0000</pubDate>
+      <sparkle:version>20261231193357</sparkle:version>
+      <sparkle:shortVersionString>1.0.29</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[Smoother everywhere: opening Ask Lumen or Notes, hiding the sidebar, showing tabs and split view no longer make the page jump or leave empty gaps, even on heavy pages like YouTube. Panels slide in solid and settle faster.]]></description>
-      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.28/Lumen.zip" sparkle:edSignature="Na66UCq54/iOdcO9InhOPQcGP/mrG0bK/+vStgWRkn2U0RWPWGfpQUDYFjAux/GwM78LRQ56ecJu0P/W1tunAg==" length="9084777" type="application/octet-stream"/>
+      <description sparkle:format="plain-text"><![CDATA[Fixes a memory leak when closing tabs, the address bar sometimes dropping the last typed letter, and pop-ups that close themselves now return you to the page that opened them.]]></description>
+      <enclosure url="https://github.com/ogoysharma/lumen/releases/download/v1.0.29/Lumen.zip" sparkle:edSignature="1x0s27E6jvuHK7LgkxPX+DiUbjw9yKYD5a7CFV92FSBhN0A2uStikzeq6sPTowFDASqYNMeHiORv0CHtEm1LBw==" length="9088288" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
